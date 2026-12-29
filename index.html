@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eli Francisco Apeles Junior · Desenvolvedor full stack</title>
+<meta name="description" content="Portfólio de Eli Francisco Apeles Junior, desenvolvedor full stack: .NET, Python, SQL Server e Protheus. O que fiz e como trabalho.">
+<link rel="canonical" href="https://juniorapeles.github.io/eli-junior/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta name="theme-color" content="#3A22E0">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Eli Francisco Apeles Junior">
+<meta property="og:description" content="Pego um problema do dia a dia e deixo funcionando.">
+<meta property="og:url" content="https://juniorapeles.github.io/eli-junior/">
+<meta property="og:image" content="https://juniorapeles.github.io/eli-junior/previa.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<style>
+:root{--azul:#3A22E0;--lima:#D4FF3D;--tinta:#0D0C14;--suave:#4A4857;--papel:#F4F3EE}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 18px/1.5 Archivo,system-ui,sans-serif;overflow-wrap:break-word;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0}
+ol,ul{list-style:none;padding:0}
+h1,h2,h3{font-stretch:125%;font-weight:900;text-transform:uppercase;letter-spacing:-.015em}
+h2{font-size:clamp(34px,7vw,96px);line-height:.95}
+h3{font-size:clamp(25px,3.6vw,48px);line-height:1}
+a{color:inherit}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+section{scroll-margin-top:0}
+.caixa{max-width:1280px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:12px 26px;border:2px solid currentColor;border-radius:99px;font-weight:700;font-size:17px;line-height:1.2;text-align:center;text-decoration:none}
+.btn.cheio{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.btn:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* topo */
+.topo{background:var(--azul);color:#fff;overflow:hidden}
+.topo .caixa{display:grid;grid-template-columns:minmax(0,1fr)}
+.foto{position:relative;align-self:end;justify-self:center;width:min(100%,460px);margin-top:12px}
+.foto img{position:relative;width:100%}
+.foto::before{content:"";position:absolute;left:50%;top:6%;width:88%;aspect-ratio:1;border-radius:50%;background:var(--lima);transform:translateX(-50%)}
+.apresenta{padding:28px 0 48px}
+h1{font-size:clamp(38px,11.4vw,62px);line-height:.92}
+h1 span{display:block}
+h1 .sobre{color:var(--lima)}
+.lema{margin-top:22px;font-size:clamp(25px,3vw,38px);font-weight:700;line-height:1.15;letter-spacing:-.01em;max-width:18em;text-wrap:balance}
+.stack{margin-top:14px;max-width:30em;opacity:.92}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.acoes .btn{flex:1 1 150px;max-width:240px}
+.topo .btn.cheio{background:var(--lima);border-color:var(--lima);color:var(--tinta)}
+@media(min-width:940px){
+  .topo .caixa{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;min-height:min(100svh,860px)}
+  .apresenta{grid-column:1;grid-row:1;align-self:center;padding:64px 0}
+  .foto{grid-column:2;grid-row:1;width:100%;max-width:640px;margin-top:40px}
+  h1{font-size:clamp(48px,5vw,66px)}
+}
+
+/* projetos */
+.titulo{padding-top:88px;padding-bottom:8px}
+.projeto{padding:40px 0 24px}
+.palco{position:relative;padding:5% 5% 0;border-radius:28px;background:var(--mat);overflow:hidden}
+.pc{width:86%;border-radius:12px 12px 0 0;overflow:hidden;box-shadow:0 24px 60px -18px rgba(0,0,0,.55);margin-bottom:-2px}
+.pc img,.cel img{width:100%}
+.cel{position:absolute;right:4%;bottom:-6%;width:21%;border:5px solid #0B0B0D;border-radius:clamp(14px,2.4vw,30px);overflow:hidden;background:#0B0B0D;box-shadow:0 24px 50px -12px rgba(0,0,0,.6)}
+.ficha{display:grid;gap:18px;padding-top:24px}
+.num{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:10px;font-weight:700}
+.selo{font-size:14px;font-weight:700;padding:4px 12px;border-radius:99px;background:var(--lima);border:1.5px solid var(--tinta)}
+dl{display:grid;gap:14px}
+dt{font-size:13px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--azul)}
+dd{font-size:clamp(18px,1.8vw,22px);line-height:1.35}
+.ficha .btn{justify-self:start}
+.url{display:none}
+@media(min-width:860px){
+  .ficha{grid-template-columns:minmax(0,5fr) minmax(0,5fr) auto;gap:40px;align-items:end;padding-top:32px}
+}
+
+/* como trabalho */
+.como{margin-top:88px;padding:88px 0;background:var(--tinta);color:#fff}
+.passos{display:grid;gap:40px 20px;margin-top:40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+.quadro{position:relative;aspect-ratio:4/3;border-radius:22px;overflow:hidden;color:var(--tinta)}
+.passos b{display:block;margin-top:16px;font-stretch:125%;font-weight:900;font-size:44px;line-height:1;color:var(--lima)}
+.passos p{margin-top:8px;font-size:21px;font-weight:700;line-height:1.3}
+.nota1{position:absolute;width:56%;padding:14px;border-radius:6px;font-weight:700;font-size:16px;line-height:1.25;box-shadow:0 10px 24px -8px rgba(0,0,0,.45)}
+.q1{background:#E8E5DA}
+.q1 .a{left:7%;top:10%;transform:rotate(-7deg);background:#fff}
+.q1 .b{right:6%;top:31%;transform:rotate(6deg);background:#FFE1D6}
+.q1 .c{left:14%;bottom:9%;transform:rotate(-2deg);background:var(--lima);outline:4px solid var(--azul)}
+.q2{background:#0E4A32}
+.q2 img{position:absolute;left:50%;top:10%;width:62%;transform:translateX(-50%) rotate(-3deg);border-radius:18px;box-shadow:0 18px 40px -10px rgba(0,0,0,.6)}
+.q3{background:#FFD3C7}
+.q3 svg{position:absolute;left:6%;bottom:0;width:38%}
+.fala{position:absolute;right:6%;top:9%;width:66%;padding:16px 18px;border-radius:20px 20px 20px 4px;background:#fff;font-weight:700;font-size:18px;line-height:1.3;box-shadow:0 10px 24px -10px rgba(0,0,0,.4)}
+.q4{background:var(--azul)}
+.janela{position:absolute;left:8%;right:8%;top:14%;bottom:-4%;border-radius:14px;background:#fff;overflow:hidden;box-shadow:0 18px 40px -12px rgba(0,0,0,.6)}
+.barra{display:flex;gap:6px;padding:10px 12px;background:#E5E3EA}
+.barra i{width:9px;height:9px;border-radius:50%;background:#9A97A8}
+.ok{display:grid;place-items:center;width:42%;aspect-ratio:1;margin:8% auto 0;border-radius:50%;background:var(--lima)}
+.ok svg{width:56%}
+.exemplo{margin-top:64px;padding:28px 20px;border-radius:28px;background:var(--papel);color:var(--tinta)}
+.exemplo h3{font-size:clamp(22px,3vw,36px)}
+.antes-depois{display:grid;gap:14px;margin-top:24px;align-items:stretch}
+.balao{padding:22px;border-radius:22px 22px 22px 6px}
+.balao span{display:block;margin-bottom:10px;font-size:13px;font-weight:800;letter-spacing:.09em;text-transform:uppercase}
+.balao p{font-size:clamp(20px,2.4vw,30px);font-weight:700;line-height:1.25}
+.errado{background:#FFD3C7}
+.errado p{text-decoration:line-through;text-decoration-color:#B3261E;text-decoration-thickness:3px}
+.certo{background:var(--lima)}
+.vira{align-self:center;justify-self:center;font-size:40px;font-weight:900;line-height:1;transform:rotate(90deg)}
+.exemplo small{display:block;margin-top:16px;font-size:15px;color:var(--suave)}
+.ia{margin-top:56px;font-size:clamp(26px,4vw,48px);font-weight:800;line-height:1.15;letter-spacing:-.015em;text-wrap:balance;max-width:20em}
+@media(min-width:760px){.exemplo{padding:48px}.antes-depois{grid-template-columns:1fr auto 1fr;gap:24px}.vira{transform:none}}
+
+/* experiência */
+.tempo{margin-top:40px}
+.tempo li{display:grid;gap:6px;padding:26px 0;border-top:3px solid var(--tinta)}
+.tempo .quando{font-stretch:125%;font-weight:900;font-size:clamp(22px,2.8vw,34px);line-height:1.1;text-transform:uppercase}
+.tempo li:first-child .quando{color:var(--azul)}
+.tempo strong{display:block;font-size:clamp(19px,2vw,24px);line-height:1.3}
+.tempo em{font-style:normal;color:var(--suave)}
+@media(min-width:760px){.tempo li{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px}}
+.exp{padding:88px 0}
+
+/* contato */
+.contato{background:var(--azul);color:#fff;padding:88px 0 56px}
+.contato .acoes .btn{flex:1 1 220px;max-width:340px}
+.contato .btn.cheio{background:var(--lima);border-color:var(--lima);color:var(--tinta)}
+.outro{margin-top:56px;padding-top:32px;border-top:2px solid rgba(255,255,255,.35)}
+.outro .btn{width:100%;max-width:420px;min-height:64px}
+.assina{margin-top:40px;font-size:15px;opacity:.85}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+@page{margin:12mm}
+@media print{
+  body{font-size:12pt;background:#fff}
+  .caixa{padding:0 16px}
+  .topo .caixa{grid-template-columns:minmax(0,3fr) minmax(0,2fr);min-height:0;gap:16px}
+  .apresenta{grid-column:1;grid-row:1;align-self:center;padding:24px 0}
+  .foto{grid-column:2;grid-row:1;margin-top:16px}
+  h1{font-size:30pt}
+  h2{font-size:30pt}
+  .lema{font-size:18pt}
+  .acoes,.outro .btn{display:none}
+  .contato .acoes{display:grid;gap:6px}
+  .contato .acoes .btn{display:block;max-width:none;min-height:0;padding:0;border:0;text-align:left}
+  .contato .acoes .btn::after,.outro p::after{content:": " attr(data-url)}
+  .titulo{padding-top:24px}
+  .projeto,.quadro,.passos li,.exemplo,.tempo li,.contato{break-inside:avoid}
+  .projeto{padding:16px 0}
+  .palco{max-width:128mm}
+  h2,h3{break-after:avoid}
+  .exp{break-inside:avoid}
+  .contato .acoes .btn.cheio{background:none;color:#fff}
+  .ficha{grid-template-columns:1fr 1fr;gap:12px 24px;padding-top:12px}
+  .ficha .btn{display:none}
+  .url{display:block;grid-column:1/-1;font-size:11pt}
+  .como{margin-top:24px;padding:24px 0}
+  .passos{grid-template-columns:1fr 1fr;gap:20px}
+  .passos b{font-size:24pt}
+  .antes-depois{grid-template-columns:1fr auto 1fr}
+  .vira{transform:none}
+  .exp,.contato{padding:32px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+<div class="caixa">
+<div class="foto"><img src="img/eli.webp" width="800" height="816" alt="Foto de Eli Francisco Apeles Junior"></div>
+<div class="apresenta">
+<h1><span>Eli Francisco</span> <span class="sobre">Apeles Junior</span></h1>
+<p class="lema">Pego um problema do dia a dia e deixo funcionando.</p>
+<p class="stack">Desenvolvedor full stack. .NET, Python, SQL Server e Protheus.</p>
+<div class="acoes">
+<a class="btn cheio" href="#projetos">Ver o que fiz</a>
+<a class="btn" href="#contato">Falar comigo</a>
+</div>
+</div>
+</div>
+</header>
+
+<main>
+<section id="projetos">
+<div class="caixa">
+<h2 class="titulo">O que fiz</h2>
+
+<article class="projeto">
+<div class="palco" style="--mat:#1D4ED8">
+<div class="pc"><img src="img/advocacia-pc.webp" width="1600" height="1000" alt="Site Escritório Atende no computador, com vídeo de apresentação"></div>
+<div class="cel"><img src="img/advocacia-cel.webp" width="520" height="1040" alt="Site Escritório Atende no celular"></div>
+</div>
+<div class="ficha">
+<div>
+<p class="num">01 <span class="selo">Projeto demonstrativo</span></p>
+<h3>Escritório Atende</h3>
+</div>
+<dl>
+<div><dt>Problema</dt><dd>Cliente de advocacia chama à noite e fica sem resposta.</dd></div>
+<div><dt>O que construí</dt><dd>Primeiro atendimento, documentos e aviso ao cliente, com vídeo.</dd></div>
+</dl>
+<a class="btn cheio" href="https://juniorapeles.github.io/escritorio-atende/">Abrir e testar</a>
+<p class="url">juniorapeles.github.io/escritorio-atende/</p>
+</div>
+</article>
+
+<article class="projeto">
+<div class="palco" style="--mat:#FF5A36">
+<div class="pc"><img src="img/video-pc.webp" width="1600" height="1000" alt="Site Videomaker Atende no computador, com orçamento na hora"></div>
+<div class="cel"><img src="img/video-cel.webp" width="520" height="1040" alt="Site Videomaker Atende no celular"></div>
+</div>
+<div class="ficha">
+<div>
+<p class="num">02 <span class="selo">Projeto demonstrativo</span></p>
+<h3>Videomaker Atende</h3>
+</div>
+<dl>
+<div><dt>Problema</dt><dd>Orçar e aprovar vídeo por mensagem toma o tempo da edição.</dd></div>
+<div><dt>O que construí</dt><dd>Orçamento na hora e aprovação com comentário no minuto do vídeo.</dd></div>
+</dl>
+<a class="btn cheio" href="https://juniorapeles.github.io/videomaker-atende/">Abrir e testar</a>
+<p class="url">juniorapeles.github.io/videomaker-atende/</p>
+</div>
+</article>
+
+<article class="projeto">
+<div class="palco" style="--mat:#0E4A32">
+<div class="pc"><img src="img/bar-pc.webp" width="1600" height="1000" alt="Site Bar no Controle no computador, com a conta de um freguês"></div>
+<div class="cel"><img src="img/bar-cel.webp" width="520" height="1040" alt="Site Bar no Controle no celular"></div>
+</div>
+<div class="ficha">
+<div>
+<p class="num">03 <span class="selo">Projeto demonstrativo</span></p>
+<h3>Bar no Controle</h3>
+</div>
+<dl>
+<div><dt>Problema</dt><dd>Fiado perdido no caderninho e noite fechada no chute.</dd></div>
+<div><dt>O que construí</dt><dd>Fiado em dois toques e fechamento da noite.</dd></div>
+</dl>
+<a class="btn cheio" href="https://juniorapeles.github.io/bar-no-controle/">Abrir e testar</a>
+<p class="url">juniorapeles.github.io/bar-no-controle/</p>
+</div>
+</article>
+
+<article class="projeto">
+<div class="palco" style="--mat:#6B1A36">
+<div class="pc"><img src="img/show-pc.webp" width="1600" height="1000" alt="Site Show Fechado no computador, com a proposta de um show"></div>
+<div class="cel"><img src="img/show-cel.webp" width="520" height="1040" alt="Site Show Fechado no celular"></div>
+</div>
+<div class="ficha">
+<div>
+<p class="num">04 <span class="selo">Projeto demonstrativo</span></p>
+<h3>Show Fechado</h3>
+</div>
+<dl>
+<div><dt>Problema</dt><dd>Cachê combinado de boca e conta feita de cabeça.</dd></div>
+<div><dt>O que construí</dt><dd>Proposta de show e divisão do cachê.</dd></div>
+</dl>
+<a class="btn cheio" href="https://juniorapeles.github.io/show-fechado/">Abrir e testar</a>
+<p class="url">juniorapeles.github.io/show-fechado/</p>
+</div>
+</article>
+
+<article class="projeto">
+<div class="palco" style="--mat:#B9B5A8">
+<div class="pc"><img src="img/principal-pc.webp" width="1600" height="1000" alt="Site principal no computador, com o carrossel de projetos"></div>
+<div class="cel"><img src="img/principal-cel.webp" width="520" height="1040" alt="Site principal no celular"></div>
+</div>
+<div class="ficha">
+<div>
+<p class="num">05 <span class="selo">Projeto demonstrativo</span></p>
+<h3>Site principal</h3>
+</div>
+<dl>
+<div><dt>Problema</dt><dd>Quatro demonstrações soltas, sem uma porta de entrada.</dd></div>
+<div><dt>O que construí</dt><dd>Um site que reúne as quatro.</dd></div>
+</dl>
+<a class="btn cheio" href="https://juniorapeles.github.io/">Abrir o site</a>
+<p class="url">juniorapeles.github.io</p>
+</div>
+</article>
+
+<p>São criações minhas, não trabalhos de clientes. Nomes e valores nas telas são de exemplo.</p>
+</div>
+</section>
+
+<section class="como" id="como">
+<div class="caixa">
+<h2>Como eu trabalho</h2>
+<ol class="passos">
+<li>
+<div class="quadro q1" aria-hidden="true">
+<span class="nota1 a">“Perco cliente que chama à noite.”</span>
+<span class="nota1 b">“O orçamento come meu dia.”</span>
+<span class="nota1 c">“O fiado some do caderno.”</span>
+</div>
+<b>1</b><p>Escolho uma dor.</p>
+</li>
+<li>
+<div class="quadro q2"><img src="img/bar-cel.webp" width="520" height="1040" alt="Demonstração do fiado aberta no celular"></div>
+<b>2</b><p>Monto uma demonstração que dá para testar.</p>
+</li>
+<li>
+<div class="quadro q3" aria-hidden="true">
+<span class="fala">“E se o cliente entender outra coisa?”</span>
+<svg viewBox="0 0 100 110">
+<path d="M6 110c2-30 20-42 44-42s42 12 44 42z" fill="#0D0C14"/>
+<circle cx="50" cy="38" r="27" fill="#3A22E0"/>
+<g fill="none" stroke="#fff" stroke-width="3.500"><circle cx="39" cy="36" r="8.500"/><circle cx="62" cy="36" r="8.500"/><path d="M47.500 36h6"/></g>
+<path d="M29 24l19 4M72 24l-19 4" stroke="#fff" stroke-width="3.500" stroke-linecap="round"/>
+<path d="M41 54q9-4 18 0" fill="none" stroke="#fff" stroke-width="3.500" stroke-linecap="round"/>
+</svg>
+</div>
+<b>3</b><p>Um avaliador fictício e bem crítico da área tenta quebrar.</p>
+</li>
+<li>
+<div class="quadro q4" aria-hidden="true">
+<div class="janela">
+<div class="barra"><i></i><i></i><i></i></div>
+<div class="ok"><svg viewBox="0 0 24 24"><path d="M4 13l5 5L20 6" fill="none" stroke="#0D0C14" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</div>
+</div>
+<b>4</b><p>Corrijo e publico.</p>
+</li>
+</ol>
+
+<div class="exemplo">
+<h3>Exemplo real, no site de advocacia</h3>
+<div class="antes-depois">
+<div class="balao errado"><span>Antes: aviso de “juntada”</span><p>“O juiz pediu mais um documento.”</p></div>
+<div class="vira" aria-hidden="true">→</div>
+<div class="balao certo"><span>Hoje</span><p>“Um novo documento foi incluído no processo.”</p></div>
+</div>
+<small>Juntada é um documento incluído no processo, não um pedido do juiz. A revisão pegou o erro.</small>
+</div>
+
+<p class="ia">Uso IA para construir mais rápido e testo antes de entregar.</p>
+</div>
+</section>
+
+<section class="exp" id="experiencia">
+<div class="caixa">
+<h2>Experiência</h2>
+<ol class="tempo">
+<li>
+<p class="quando">2026 até hoje</p>
+<div><strong>Desenvolvedor full stack (.NET/C#)</strong><em>Consultoria de ERP Protheus. Entrei como analista de sistemas.</em></div>
+</li>
+<li>
+<p class="quando">2024 a jan/2026</p>
+<div><strong>Desenvolvedor Java júnior</strong><em>VisualMix</em></div>
+</li>
+<li>
+<p class="quando">2023 a 2024</p>
+<div><strong>Desenvolvedor júnior</strong><em>IT Power</em></div>
+</li>
+</ol>
+</div>
+</section>
+
+<section class="contato" id="contato">
+<div class="caixa">
+<h2>Falar comigo</h2>
+<div class="acoes">
+<a class="btn cheio" href="https://wa.me/5511974717097?text=Oi%2C%20Eli!%20Vi%20seu%20portf%C3%B3lio." data-url="(11) 97471-7097">WhatsApp</a>
+<a class="btn" href="mailto:elijunior.apeles2005@gmail.com" data-url="elijunior.apeles2005@gmail.com">E-mail</a>
+<a class="btn" href="https://www.linkedin.com/in/develi/" rel="me" data-url="linkedin.com/in/develi">LinkedIn</a>
+</div>
+<div class="outro">
+<a class="btn" href="https://juniorapeles.github.io/">Quero uma página assim</a>
+<p class="url" data-url="juniorapeles.github.io">Quero uma página assim</p>
+</div>
+<p class="assina">Eli Francisco Apeles Junior</p>
+</div>
+</section>
+</main>
+</body>
+</html>
